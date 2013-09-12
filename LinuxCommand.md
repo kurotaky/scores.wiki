@@ -6,3 +6,8 @@ echo $PATH
 ```
 env | grep PATH
 ```
+
+## rsync と scp
+### rsync
+
+### scp
