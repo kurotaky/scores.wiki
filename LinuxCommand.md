@@ -11,8 +11,12 @@ env | grep PATH
 ### rsync
 カレントディレクトリの zip ファイルをリモートのディレクトリに rsync する
 ```
-rsync -av ./mameblo.zip root@www.mameblo.com:/tmp/hoge
+rsync -av ./mameblo.zip username@www.mameblo.com:/tmp/hoge
 ```
 
 
 ### scp
+heteml に scp する場合
+```
+scp -r -P 2222 ./mameblo.zip username@ssh***.heteml.jp:/home/sites/heteml/users/u/s/e/username/web/
+```
