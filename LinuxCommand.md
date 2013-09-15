@@ -20,3 +20,9 @@ heteml に scp する場合
 ```
 scp -r -P 2222 ./mameblo.zip username@ssh***.heteml.jp:/home/sites/heteml/users/u/s/e/username/web/
 ```
+
+### dig
+`dig` コマンドでANSWER SECTION　を表示
+```
+dig +noall +answer mo-fu.org
+```
