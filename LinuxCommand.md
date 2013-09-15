@@ -27,3 +27,10 @@ scp -r -P 2222 ./mameblo.zip username@ssh***.heteml.jp:/home/sites/heteml/users/
 ```
 dig +noall +answer mo-fu.org
 ```
+
+
+## シンボリックリンクの作成
+`kurotaky.github.io` へのリンクを `public` という名前で作成
+```
+ln -s ../kurotaky.github.io public
+```
