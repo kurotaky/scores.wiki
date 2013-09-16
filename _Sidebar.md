@@ -1,2 +1,1 @@
-# LinuxCommand
- * 
+* [LinuxCommand](https://github.com/kurotaky/scores/wiki/LinuxCommand)
