@@ -1,1 +1,2 @@
 * [LinuxCommand](https://github.com/kurotaky/scores/wiki/LinuxCommand)
+* [PHPTips](https://github.com/kurotaky/scores/wiki/PHPTips)
