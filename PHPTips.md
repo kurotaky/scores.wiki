@@ -1,4 +1,4 @@
-PHP関連の情報をまとめる
+PHPのTipsです。
 
 ## php.ini の場所
 
