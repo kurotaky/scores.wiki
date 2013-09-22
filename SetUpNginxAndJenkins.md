@@ -17,7 +17,7 @@ sudo service nginx restart
 ```
 
 /etc/nginx/sites-available/default
-```sh
+```nginx
         location /jenkins {
                 proxy_pass http://ci.example.com:8080;
         }
