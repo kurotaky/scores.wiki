@@ -26,6 +26,6 @@ sudo service nginx restart
 `--prefix=/jenkins` を JENKINS_ARGS に追加
 
 /etc/default/jenkins
-```
+```sh
 JENKINS_ARGS="--prefix=/jenkins --webroot=$JENKINS_RUN/war --httpPort=$HTTP_PORT"
 ```
