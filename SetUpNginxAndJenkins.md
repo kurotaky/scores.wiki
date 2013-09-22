@@ -16,8 +16,8 @@ sudo service jenkins restart
 sudo service nginx restart
 ```
 
-```
+```nginx
         location /jenkins {
                 proxy_pass http://www9116ue.sakura.ne.jp:8080;
         }
-```nginx
+```
