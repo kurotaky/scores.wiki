@@ -29,3 +29,9 @@ sudo service nginx restart
 ```sh
 JENKINS_ARGS="--prefix=/jenkins --webroot=$JENKINS_RUN/war --httpPort=$HTTP_PORT"
 ```
+
+
+参考URL
+* http://d.hatena.ne.jp/okinaka/20111116/1321445079
+* http://www.kyamada.com/51
+* 
