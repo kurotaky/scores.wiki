@@ -16,8 +16,16 @@ sudo service jenkins restart
 sudo service nginx restart
 ```
 
+/etc/nginx/sites-available/default
 ```nginx
         location /jenkins {
-                proxy_pass http://www9116ue.sakura.ne.jp:8080;
+                proxy_pass http://ci.example.com:8080;
         }
+```
+
+`--prefix=/jenkins` を JENKINS_ARGS に追加
+
+/etc/default/jenkins
+```
+JENKINS_ARGS="--prefix=/jenkins --webroot=$JENKINS_RUN/war --httpPort=$HTTP_PORT"
 ```
