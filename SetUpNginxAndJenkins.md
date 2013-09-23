@@ -1,4 +1,6 @@
-nginx経由で jenkins にアクセス出来るようにする。
+## jenkins とか nginx の設定とか
+
+### nginx 経由で jenkins にアクセス出来るようにする。
 
 ```sh
 sudo apt-get update
@@ -31,7 +33,7 @@ JENKINS_ARGS="--prefix=/jenkins --webroot=$JENKINS_RUN/war --httpPort=$HTTP_PORT
 ```
 
 
-参考URL
+#### 参考URL
 * http://d.hatena.ne.jp/okinaka/20111116/1321445079
 * http://www.kyamada.com/51
-* 
+* https://sites.google.com/site/xpjugwestt/theme/play/setup-full
