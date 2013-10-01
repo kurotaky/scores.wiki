@@ -1,6 +1,6 @@
 ## cron の設定
 
-```cron
+```sh
 # .---------------- Minute (0 - 59)
 # |  .------------- Hour   (0 - 23)
 # |  |  .---------- Day of month (1 - 31)
@@ -9,4 +9,5 @@
 # |  |  |  |  |
 # *  *  *  *  *  command to be executed (Example: cd ~/current && bundle exec ruby your_cron.rb )
 ```
+
 参考: http://info.sqale.jp/?eid=17
