@@ -22,6 +22,11 @@ mysqldump -u username -p database_name users > users_`date +%Y%m%d-%H%M%S`.sql
 mysql -u root -p --single-transaction --default-character-set=ujis hogehoge_db < users_20131030-115626.sql
 ```
 
+## Rename
+```sql
+rename table old_table TO new_table
+```
+
 ## 参考URL
 ### 外部キー制約
 * http://dev.mysql.com/doc/refman/4.1/ja/innodb-foreign-key-constraints.html
