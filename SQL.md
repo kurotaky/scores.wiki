@@ -14,7 +14,11 @@ show create table users\G
 ## Dump
 ### mysqldump
 ```sql
-mysqldump -u username -p database_name users > users_`date +%Y%m%d-%H%M%S`.sql
+mysqldump -u username -p database_name table_name > table_name_`date +%Y%m%d-%H%M%S`.sql
+```
+
+```sql
+mysqldump --single-transaction db_name table_name > table_`date +%Y%m%d-%H%M%S`.sql
 ```
 
 ### import(トランザクションあり, ujis)
