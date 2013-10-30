@@ -12,9 +12,14 @@ show create table users\G
 ```
 
 ## Dump
-mysqldump
+### mysqldump
 ```sql
 mysqldump -u username -p database_name users > users_`date +%Y%m%d-%H%M%S`.sql
+```
+
+### import
+```sql
+mysql -u root -p --default-character-set=euc-jp hogehoge_db < dump.sql
 ```
 
 ## 参考URL
