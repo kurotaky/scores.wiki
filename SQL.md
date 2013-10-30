@@ -17,9 +17,9 @@ show create table users\G
 mysqldump -u username -p database_name users > users_`date +%Y%m%d-%H%M%S`.sql
 ```
 
-### import(トランザクションあり, EUC-JP)
+### import(トランザクションあり, ujis)
 ```sql
-mysql -u root -p --single-transaction --default-character-set=euc-jp hogehoge_db < users_20131030-115626.sql
+mysql -u root -p --single-transaction --default-character-set=ujis hogehoge_db < users_20131030-115626.sql
 ```
 
 ## 参考URL
