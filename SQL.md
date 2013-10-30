@@ -11,6 +11,11 @@ insert into entries(account_id) select account_id from accounts where type = 5;
 show create table users\G
 ```
 
+## Dump
+mysqldump
+```sql
+mysqldump -u username -p database_name users > users_`date +%Y%m%d-%H%M%S`.sql
+```
 
 ## 参考URL
 ### 外部キー制約
