@@ -24,7 +24,7 @@ mysql -u root -p --single-transaction --default-character-set=ujis hogehoge_db <
 
 ## Rename
 ```sql
-rename table old_table TO new_table
+rename table old_table to new_table
 ```
 
 ## 参考URL
