@@ -1,5 +1,6 @@
 * [LinuxCommand](https://github.com/kurotaky/scores/wiki/LinuxCommand)
- * [rsync/scp](wiki/rsync-and-scp)
+ * [rsync/scp](https://github.com/kurotaky/scores/wiki/rsync-and-scp)
+ * [DNS](https://github.com/kurotaky/scores/wiki/DNS)
 * [PHPTips](https://github.com/kurotaky/scores/wiki/PHPTips)
 * [GitHubTips](https://github.com/kurotaky/scores/wiki/GitHubTips)
 * [SetupNginxAndJenkins](https://github.com/kurotaky/scores/wiki/SetUpNginxAndJenkins)
