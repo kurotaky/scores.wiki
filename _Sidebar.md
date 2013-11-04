@@ -2,6 +2,7 @@
  * [rsync/scp](https://github.com/kurotaky/scores/wiki/rsync-and-scp)
  * [DNS](https://github.com/kurotaky/scores/wiki/DNS)
  * [SymbolicLink](https://github.com/kurotaky/scores/wiki/SymbolicLink)
+ * [PATH](https://github.com/kurotaky/scores/wiki/PATH)
 * [PHPTips](https://github.com/kurotaky/scores/wiki/PHPTips)
 * [GitHubTips](https://github.com/kurotaky/scores/wiki/GitHubTips)
 * [SetupNginxAndJenkins](https://github.com/kurotaky/scores/wiki/SetUpNginxAndJenkins)
