@@ -1,4 +1,4 @@
-## rsync/scp
+## rsyncとscpメモ
 ### rsync
 カレントディレクトリの zip ファイルをリモートのディレクトリに rsync する
 ```
