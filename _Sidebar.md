@@ -1,7 +1,5 @@
 * [LinuxCommand](https://github.com/kurotaky/scores/wiki/LinuxCommand)
- * [hoge](https://github.com/)
- * fooooooo
-  * bar
+ * [rsync/scp](https://github.com/)
 * [PHPTips](https://github.com/kurotaky/scores/wiki/PHPTips)
 * [GitHubTips](https://github.com/kurotaky/scores/wiki/GitHubTips)
 * [SetupNginxAndJenkins](https://github.com/kurotaky/scores/wiki/SetUpNginxAndJenkins)
