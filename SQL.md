@@ -34,3 +34,10 @@ rename table old_table to new_table
 ## 参考URL
 ### 外部キー制約
 * http://dev.mysql.com/doc/refman/4.1/ja/innodb-foreign-key-constraints.html
+
+## CSV Load
+### select した結果をcsv ファイルに書き出す
+
+```
+select name from users where users_id = 9696 INTO OUTFILE "/tmp/users_20131106.csv";
+```
