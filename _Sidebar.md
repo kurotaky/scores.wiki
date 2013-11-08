@@ -10,4 +10,3 @@
 * [Cron](https://github.com/kurotaky/scores/wiki/Cron)
 * [SQL](https://github.com/kurotaky/scores/wiki/SQL)
 * [Apache](https://github.com/kurotaky/scores/wiki/Apache)
- * []()
