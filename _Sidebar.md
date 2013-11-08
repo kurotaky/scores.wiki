@@ -3,6 +3,7 @@
  * [DNS](https://github.com/kurotaky/scores/wiki/DNS)
  * [SymbolicLink](https://github.com/kurotaky/scores/wiki/SymbolicLink)
  * [PATH](https://github.com/kurotaky/scores/wiki/PATH)
+ * [dev null](https://github.com/kurotaky/scores/wiki/2-&1----dev-null)
 * [PHPTips](https://github.com/kurotaky/scores/wiki/PHPTips)
 * [GitHubTips](https://github.com/kurotaky/scores/wiki/GitHubTips)
 * [SetupNginxAndJenkins](https://github.com/kurotaky/scores/wiki/SetUpNginxAndJenkins)
