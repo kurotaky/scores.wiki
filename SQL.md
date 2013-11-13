@@ -38,6 +38,14 @@ rename table old_table to new_table
 ## CSV Load
 ### select した結果をcsv ファイルに書き出す
 
-```
+```sql
 select name from users where users_id = 9696 INTO OUTFILE "/tmp/users_20131106.csv";
 ```
+
+カンマ区切り
+```sql
+TERMINATED BY ','; -- カンマで値を区切る
+```
+
+### 参考URL
+* http://c-brains.jp/blog/wsg/10/06/16-101352.php
