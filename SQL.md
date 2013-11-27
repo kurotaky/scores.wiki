@@ -44,7 +44,8 @@ select name from users where users_id = 9696 INTO OUTFILE "/tmp/users_20131106.c
 
 カンマ区切り
 ```sql
-TERMINATED BY ','; -- カンマで値を区切る
+-- カンマで値を区切る
+select name from users where users_id = 9696 FIELDS TERMINATED BY ',' INTO OUTFILE "/tmp/users_20131106.csv";
 ```
 
 ### 参考URL
