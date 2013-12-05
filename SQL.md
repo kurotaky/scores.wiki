@@ -60,5 +60,8 @@ into table coupons FIELDS TERMINATED BY ','
 (coupon_code);
 ```
 
+#### 参考
+* http://d.hatena.ne.jp/kanonji/20110920/1316492030
+
 ### 参考URL
 * http://c-brains.jp/blog/wsg/10/06/16-101352.php
