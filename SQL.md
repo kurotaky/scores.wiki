@@ -49,12 +49,14 @@ select name from users where users_id = 9696 FIELDS TERMINATED BY ',' INTO OUTFI
 ```
 
 ### CSVファイルから指定したカラムにデータを読み込む
-```csv
+CSVファイル
+```
 hogehoge-coupons,
 fugafuga-coupons,
 ```
 
-```sql
+LOAD DATA INFILE
+```
 load data infile '/tmp/hogehoge.csv'
 into table coupons FIELDS TERMINATED BY ','
 (coupon_code);
@@ -62,6 +64,4 @@ into table coupons FIELDS TERMINATED BY ','
 
 #### 参考
 * http://d.hatena.ne.jp/kanonji/20110920/1316492030
-
-### 参考URL
 * http://c-brains.jp/blog/wsg/10/06/16-101352.php
