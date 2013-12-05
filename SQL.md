@@ -42,10 +42,22 @@ rename table old_table to new_table
 select name from users where users_id = 9696 INTO OUTFILE "/tmp/users_20131106.csv";
 ```
 
-カンマ区切り
+#### カンマ区切り
 ```sql
 -- カンマで値を区切る
 select name from users where users_id = 9696 FIELDS TERMINATED BY ',' INTO OUTFILE "/tmp/users_20131106.csv";
+```
+
+### CSVファイルから指定したカラムにデータを読み込む
+```csv
+hogehoge-coupons,
+fugafuga-coupons,
+```
+
+```sql
+load data infile '/tmp/hogehoge.csv'
+into table coupons FIELDS TERMINATED BY ','
+(coupon_code);
 ```
 
 ### 参考URL
