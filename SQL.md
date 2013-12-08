@@ -5,6 +5,11 @@
 insert into entries(account_id) select account_id from accounts where type = 5;
 ```
 
+## Drop
+### 複数のカラムを削除
+```sql
+alter table schema_migrations drop migrated_at, drop fingerprint, drop name;
+```
 ## テーブルの情報をチェック
 ### show create table
 ```sql
