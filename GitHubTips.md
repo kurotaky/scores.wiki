@@ -4,7 +4,7 @@
 ## コメント投稿時のショートカット
 ボタン押さなくても、コメント書いた後に `command + Enter` で投稿できる。
 
-## hubコマンド
+## [hub](https://github.com/github/hub)コマンド
 ### PullRequest
 HEAD(mamebro:show-follow-brother-entries) から BASE(mamebro:develop)
 へPullRequest
