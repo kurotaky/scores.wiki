@@ -3,3 +3,11 @@
 
 ## コメント投稿時のショートカット
 ボタン押さなくても、コメント書いた後に `command + Enter` で投稿できる。
+
+## hubコマンド
+### PullRequest
+HEAD(mamebro:show-follow-brother-entries) から BASE(mamebro:develop)
+へPullRequest
+```
+hub pull-request -b mamebro:develop -h mamebro:show-follow-brother-entries
+```
