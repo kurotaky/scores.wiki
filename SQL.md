@@ -70,3 +70,13 @@ into table coupons FIELDS TERMINATED BY ','
 #### 参考
 * http://d.hatena.ne.jp/kanonji/20110920/1316492030
 * http://c-brains.jp/blog/wsg/10/06/16-101352.php
+
+## index
+### explain
+
+```sql
+explain select
+```
+
+### explain結果の見方
+* http://nippondanji.blogspot.jp/2009/03/mysqlexplain.html
