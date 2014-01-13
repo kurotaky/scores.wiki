@@ -5,9 +5,9 @@
 * https://toolbelt.heroku.com/
 
 ### publickeyの登録
-```
-heroku keys:add ~/.ssh/id_rsa.pub
-``` 
+`heroku keys:add ~/.ssh/id_rsa.pub`
+
+
 ### アプリ作成
 ```
 heroku create
