@@ -8,7 +8,7 @@
 `heroku keys:add ~/.ssh/id_rsa.pub`
 
 
-### アプリ作成
+### herokuにアプリ作成してリリースするまで
 ```
 heroku create
 git push heroku master
