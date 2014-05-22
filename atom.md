@@ -5,5 +5,10 @@
 * 指定した行へジャンプ `ctrl-g`
  * https://atom.io/packages/go-to-line
 
+* github を開く `alt-g, o`
+
+### 参考
+* http://qiita.com/horimislime/items/72de9580125151ac6af0
+
 ## atom のダウンロード
 https://atom.io/
