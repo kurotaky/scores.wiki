@@ -9,3 +9,6 @@ brew upgrade --HEAD ruby-build
 ```
 rbenv install 2.1.2
 ```
+
+## 参考
+* http://qiita.com/chezou/items/658a058ae22eb5bf6c5e
