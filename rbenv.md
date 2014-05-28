@@ -5,10 +5,14 @@
 brew upgrade --HEAD ruby-build
 ```
 
-## Rubyをrbenvでインストール
+### Rubyをrbenvでインストール
 ```
 rbenv install 2.1.2
 ```
 
-## 参考
+### 参考
 * http://qiita.com/chezou/items/658a058ae22eb5bf6c5e
+* http://willnet.in/70
+
+## rbenvとruby-buildでRuby環境を最新に保つ
+see: https://gist.github.com/mochiz/4736183
