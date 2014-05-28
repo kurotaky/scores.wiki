@@ -12,3 +12,4 @@
 * [Apache](https://github.com/kurotaky/scores/wiki/Apache)
 * [HerokuCommand](https://github.com/kurotaky/scores/wiki/HerokuCommand)
 * [atom](atom)
+* [rbenv](rbenv)
