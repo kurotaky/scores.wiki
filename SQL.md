@@ -5,6 +5,12 @@
 insert into entries(account_id) select account_id from accounts where type = 5;
 ```
 
+### 同じテーブルにinsertする
+1,2,4,8...と増えていく
+```sql
+insert into t_table (name) select name from t_table;
+```
+
 ## Drop
 ### 複数のカラムを削除
 ```sql
