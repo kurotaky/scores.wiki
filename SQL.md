@@ -56,7 +56,7 @@ select name from users where users_id = 9696 INTO OUTFILE "/tmp/users_20131106.c
 #### カンマ区切り
 ```sql
 -- カンマで値を区切る
-select name from users where users_id = 9696 FIELDS TERMINATED BY ',' INTO OUTFILE "/tmp/users_20131106.csv";
+select name from users where users_id = 9696 INTO OUTFILE "/tmp/users_20131106.csv" FIELDS TERMINATED BY ',';
 ```
 
 ### CSVファイルから指定したカラムにデータを読み込む
