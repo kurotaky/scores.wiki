@@ -13,3 +13,4 @@
 * [HerokuCommand](https://github.com/kurotaky/scores/wiki/HerokuCommand)
 * [atom](atom)
 * [rbenv](rbenv)
+* [RSpec](Rspec)
