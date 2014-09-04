@@ -13,3 +13,8 @@
 
 ## atom のダウンロード
 https://atom.io/
+
+## プラグインのインストール
+```
+apm install vim-mode
+```
