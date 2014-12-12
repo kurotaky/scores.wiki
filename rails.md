@@ -14,3 +14,9 @@ Rails.logger.debug(@users)
 
 #### 便利gem
 * [better_errors](https://github.com/charliesome/better_errors)
+
+### マイグレーション
+#### カラム追加
+```
+bin/rails g migration AddOrderNumberToContracts order_number:string 
+```
