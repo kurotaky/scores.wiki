@@ -20,3 +20,13 @@ Rails.logger.debug(@users)
 ```
 bin/rails g migration AddOrderNumberToContracts order_number:string 
 ```
+
+デフォルト値追加
+generate後に以下のように追加する。
+```ruby
+class AddCradleToRouters < ActiveRecord::Migration
+  def change
+    add_column :routers, :cradle, :integer, default: 0
+  end
+end
+```
