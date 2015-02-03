@@ -32,6 +32,7 @@ end
 ```
 
 ### カラムの位置を指定
+phoneカラムの隣に作成
 ```ruby
 class AddMobilePhoneToUsers < ActiveRecord::Migration
   def change
