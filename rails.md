@@ -30,3 +30,12 @@ class AddCradleToRouters < ActiveRecord::Migration
   end
 end
 ```
+
+### カラムの位置をし指定
+```ruby
+class AddMobilePhoneToUsers < ActiveRecord::Migration
+  def change
+    add_column :users, :mobile_phone, :string, after: :phone
+  end
+end
+```
